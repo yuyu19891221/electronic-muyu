@@ -1,0 +1,31 @@
+<svg width="640" height="420" viewBox="0 0 640 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="woodGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(228 178) rotate(46.7) scale(174 143)">
+      <stop stop-color="#FFCAA9"/>
+      <stop offset="0.22" stop-color="#A53817"/>
+      <stop offset="0.72" stop-color="#7A220F"/>
+      <stop offset="1" stop-color="#4A150C"/>
+    </radialGradient>
+    <radialGradient id="woodSpec" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(188 124) rotate(43.3) scale(67 42)">
+      <stop stop-color="#FFF3E8"/>
+      <stop offset="1" stop-color="#FFF3E8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="groove" x1="119" y1="189" x2="334" y2="214" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1C0704"/>
+      <stop offset="1" stop-color="#3A0D09"/>
+    </linearGradient>
+    <linearGradient id="hammerWood" x1="430" y1="97" x2="531" y2="280" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B94822"/>
+      <stop offset="1" stop-color="#7C250F"/>
+    </linearGradient>
+  </defs>
+  <path d="M76 251.468C76 167.718 145.566 100 231.5 100C286.215 100 334.33 127.545 361.798 169.392C375.451 190.181 389.887 222.853 389.887 259.053C389.887 313.061 349.949 352.985 298.696 352.985H196.269C128.722 352.985 76 307.672 76 251.468Z" fill="url(#woodGlow)"/>
+  <path d="M320.632 273.87C340.123 278.357 352.707 291.593 356.224 314.137C356.726 317.359 359.276 319.868 362.505 320.329L380.312 322.872C384.324 323.445 388 320.326 388 316.273V291.434C388 286.553 383.634 282.826 378.82 283.6L345.247 288.996C333.888 290.822 323.302 284.8 318.624 274.28L320.632 273.87Z" fill="#6A210F"/>
+  <path d="M83 205.856C101.348 190.622 120.519 183.005 140.512 183.005C160.506 183.005 174.754 183.005 183.258 183.005" stroke="#F7D0BC" stroke-width="5" stroke-linecap="round" opacity="0.75"/>
+  <path d="M76 210.278C76 196.857 80.6018 190.147 89.8054 190.147H175.194L323.721 183.891C335.986 183.374 345.393 193.481 343.419 205.598C342.641 210.376 339.755 214.54 335.542 217.117L235.798 278.127C231.787 280.58 227.176 281.874 222.474 281.874H156.248C128.988 281.874 103.24 269.867 86.4324 249.026L77.0901 237.446C73.7588 233.316 72.2924 228.047 73.0473 222.802L76 210.278Z" fill="url(#groove)"/>
+  <ellipse cx="188" cy="130" rx="58" ry="34" fill="url(#woodSpec)" opacity="0.88"/>
+  <ellipse cx="255" cy="224" rx="72" ry="34" fill="#111111" opacity="0.08"/>
+  <rect x="441.858" y="101.949" width="30" height="186" rx="15" transform="rotate(35.1144 441.858 101.949)" fill="url(#hammerWood)"/>
+  <circle cx="421.917" cy="102.917" r="36" fill="url(#hammerWood)"/>
+  <ellipse cx="405.215" cy="88.608" rx="18" ry="11" transform="rotate(-18.3504 405.215 88.608)" fill="#FFD6C2" opacity="0.45"/>
+</svg>

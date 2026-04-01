@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>电子木鱼</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=Noto+Serif+SC:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-scene">
+      <section class="phone-stage">
+        <div class="phone-frame">
+          <div class="phone-notch"></div>
+          <div class="phone-screen">
+            <header class="app-header">
+              <div class="brand-copy"></div>
+              <div id="headerMeritPill" class="merit-pill">
+                <span>总功德</span>
+                <strong id="headerMeritValue">0</strong>
+              </div>
+            </header>
+
+            <section class="page-viewport">
+              <section id="homePage" class="page-section is-active">
+                <section id="altarBackdrop" class="hero-altar">
+                  <div class="buddha-halo"></div>
+                  <div id="incenseVisual" class="incense-visual" aria-hidden="true">
+                    <span class="incense-stick"></span>
+                    <span class="smoke smoke-a"></span>
+                    <span class="smoke smoke-b"></span>
+                    <span class="smoke smoke-c"></span>
+                  </div>
+                  <div id="fortuneVisual" class="fortune-visual" aria-hidden="true">
+                    <div class="fortune-box">
+                      <span class="fortune-stick stick-1"></span>
+                      <span class="fortune-stick stick-2"></span>
+                      <span class="fortune-stick stick-3"></span>
+                      <span id="fortuneDrawnStick" class="fortune-stick drawn-stick"></span>
+                    </div>
+                  </div>
+                  <svg class="buddha-lines" viewBox="0 0 260 250" aria-hidden="true">
+                    <g class="pixel-art">
+                      <rect x="88" y="18" width="84" height="12" class="pixel-gold-3" />
+                      <rect x="76" y="30" width="108" height="12" class="pixel-gold-3" />
+                      <rect x="64" y="42" width="132" height="24" class="pixel-gold-2" />
+                      <rect x="64" y="66" width="132" height="84" class="pixel-gold-1" />
+                      <rect x="52" y="78" width="12" height="60" class="pixel-gold-2" />
+                      <rect x="196" y="78" width="12" height="60" class="pixel-gold-2" />
+                      <rect x="88" y="78" width="24" height="12" class="pixel-gold-4" />
+                      <rect x="148" y="78" width="24" height="12" class="pixel-gold-4" />
+                      <rect x="100" y="102" width="16" height="12" class="pixel-gold-3" />
+                      <rect x="144" y="102" width="16" height="12" class="pixel-gold-3" />
+                      <rect x="116" y="114" width="28" height="12" class="pixel-gold-4" />
+                      <rect x="88" y="150" width="84" height="24" class="pixel-gold-2" />
+                      <rect x="76" y="174" width="108" height="24" class="pixel-gold-1" />
+                      <rect x="64" y="198" width="132" height="20" class="pixel-gold-2" />
+                      <rect x="40" y="150" width="24" height="60" class="pixel-gold-2" />
+                      <rect x="196" y="150" width="24" height="60" class="pixel-gold-2" />
+                      <rect x="52" y="210" width="36" height="20" class="pixel-gold-3" />
+                      <rect x="172" y="210" width="36" height="20" class="pixel-gold-3" />
+                      <rect x="88" y="218" width="84" height="20" class="pixel-gold-1" />
+                      <rect x="100" y="42" width="60" height="12" class="pixel-face-shadow" />
+                      <rect x="112" y="66" width="36" height="12" class="pixel-face-shadow" />
+                    </g>
+                  </svg>
+
+                  <button id="muyuBtn" class="muyu-button" aria-label="敲木鱼">
+                    <span class="mallet"></span>
+                    <span class="muyu-shadow"></span>
+                    <span class="muyu-base"></span>
+                    <span class="muyu-viewer" aria-hidden="true">
+                      <svg class="muyu-lines" viewBox="0 0 240 180">
+                        <g class="pixel-art">
+                          <rect x="56" y="124" width="128" height="12" class="pixel-cushion-3" />
+                          <rect x="48" y="112" width="144" height="16" class="pixel-cushion-2" />
+                          <rect x="60" y="100" width="120" height="12" class="pixel-cushion-1" />
+                          <rect x="76" y="96" width="88" height="8" class="pixel-cushion-hi" />
+
+                          <rect x="78" y="44" width="78" height="14" class="pixel-wood-3" />
+                          <rect x="60" y="58" width="114" height="14" class="pixel-wood-3" />
+                          <rect x="48" y="72" width="126" height="18" class="pixel-wood-2" />
+                          <rect x="40" y="90" width="130" height="18" class="pixel-wood-2" />
+                          <rect x="44" y="108" width="108" height="16" class="pixel-wood-1" />
+                          <rect x="54" y="124" width="84" height="10" class="pixel-wood-1" />
+                          <rect x="150" y="76" width="18" height="16" class="pixel-tail-1" />
+                          <rect x="162" y="88" width="12" height="16" class="pixel-tail-1" />
+
+                          <rect x="86" y="74" width="54" height="6" class="pixel-cut-1" />
+                          <rect x="104" y="80" width="30" height="12" class="pixel-cut-1" />
+                          <rect x="118" y="92" width="16" height="14" class="pixel-cut-1" />
+                          <rect x="138" y="106" width="10" height="10" class="pixel-cut-2" />
+
+                          <rect x="50" y="136" width="128" height="8" class="pixel-shadow-1" />
+                        </g>
+                      </svg>
+                    </span>
+                    <span id="gongdeBurst" class="gongde-burst">功德 +1</span>
+                  </button>
+                </section>
+
+                <section class="home-panel">
+                  <div class="quick-actions home-actions">
+                    <button id="audienceBtn" class="ghost-button">礼佛</button>
+                    <button id="incenseBtn" class="ghost-button">奉香</button>
+                    <button id="blessingBtn" class="ghost-button">问签</button>
+                  </div>
+                </section>
+              </section>
+
+              <section id="recordPage" class="secondary-panels page-section" hidden>
+                <article class="panel profile-panel record-hero">
+                  <div>
+                    <p class="section-tag">我的信息</p>
+                    <strong class="record-name" id="accountValue">muyu-user</strong>
+                    <p class="panel-note">记录修行进度与今日状态</p>
+                  </div>
+                  <div class="record-chip">
+                    <span>连续签到</span>
+                    <strong id="profileStreakValue">0 天</strong>
+                  </div>
+                </article>
+
+                <article class="panel record-stats">
+                  <div class="profile-grid compact-grid">
+                    <div class="profile-item">
+                      <span>总功德</span>
+                      <strong id="meritValue">0</strong>
+                    </div>
+                    <div class="profile-item">
+                      <span>今日功德</span>
+                      <strong id="todayKnocks">0</strong>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="panel record-menu">
+                  <button class="menu-row" type="button" data-panel-target="practiceSheet">
+                    <div>
+                      <span class="menu-title">签到与修行</span>
+                      <p class="panel-note">查看签到、香火值和今日进度</p>
+                    </div>
+                    <strong class="menu-value" id="signInStatus">未完成</strong>
+                  </button>
+
+                  <button class="menu-row" type="button" data-panel-target="baziSheet">
+                    <div>
+                      <span class="menu-title">赛博八字</span>
+                      <p class="panel-note">生成当前时刻的娱乐版八字</p>
+                    </div>
+                    <strong class="menu-arrow">进入</strong>
+                  </button>
+
+                  <button class="menu-row" type="button" data-panel-target="logSheet">
+                    <div>
+                      <span class="menu-title">功德记录</span>
+                      <p class="panel-note">查看近期木鱼、拜佛与烧香记录</p>
+                    </div>
+                    <strong class="menu-arrow">查看</strong>
+                  </button>
+                </article>
+              </section>
+            </section>
+
+            <nav class="bottom-tabs" aria-label="底部导航">
+              <button id="homeTabBtn" class="tab-chip is-active" type="button">佛前</button>
+              <button id="recordTabBtn" class="tab-chip" type="button">修行录</button>
+            </nav>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="fortuneModal" class="fortune-modal" hidden>
+      <div id="fortuneBackdrop" class="fortune-backdrop"></div>
+      <section class="fortune-card fortune-slip" role="dialog" aria-modal="true" aria-labelledby="fortuneTitle">
+        <div class="fortune-slip-head">
+          <h2 id="fortuneTitle">真武灵签</h2>
+        </div>
+        <div class="fortune-slip-body">
+          <div class="fortune-main">
+            <p id="fortuneTopic" class="fortune-topic">静观</p>
+            <div id="fortuneValue" class="fortune-value">
+              <span class="fortune-col">静心片刻</span>
+              <span class="fortune-col">签意自会</span>
+              <span class="fortune-col">缓缓现前</span>
+            </div>
+          </div>
+          <aside class="fortune-side">
+            <div class="fortune-side-block">
+              <span class="fortune-side-label">签号</span>
+              <strong id="fortuneLot">第九签</strong>
+            </div>
+            <div class="fortune-side-block">
+              <span class="fortune-side-label">签品</span>
+              <strong id="fortuneLevel">中平</strong>
+            </div>
+          </aside>
+        </div>
+        <button id="fortuneCloseBtn" class="ghost-button">收签</button>
+      </section>
+    </div>
+
+    <div id="detailModal" class="fortune-modal detail-modal" hidden>
+      <div id="detailBackdrop" class="fortune-backdrop"></div>
+      <section class="fortune-card detail-card" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
+        <div class="detail-head">
+          <button id="detailCloseBtn" class="text-button" type="button">关闭</button>
+        </div>
+        <h2 id="detailTitle">签到与修行</h2>
+
+        <section id="practiceSheet" class="detail-sheet" hidden>
+          <div class="detail-stack">
+            <button id="signInBtn" class="ghost-button">每日签到</button>
+            <div class="panel detail-panel">
+              <div class="panel-top">
+                <p class="section-tag">香火值</p>
+                <strong id="incenseValue">0 / 3</strong>
+              </div>
+              <div class="meter">
+                <div id="incenseFill" class="meter-fill"></div>
+              </div>
+              <p id="incenseStatus" class="panel-note">点一炷香，净一分心。</p>
+            </div>
+            <div class="panel detail-panel">
+              <p class="section-tag">修行进度</p>
+              <ul class="task-list">
+                <li>
+                  <span>每日签到</span>
+                  <strong id="practiceSignInStatus">未完成</strong>
+                </li>
+                <li>
+                  <span>拜见佛祖</span>
+                  <strong id="audienceStatus">未完成</strong>
+                </li>
+                <li>
+                  <span>烧香三次</span>
+                  <strong id="ritualStatus">0 / 3</strong>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section id="baziSheet" class="detail-sheet" hidden>
+          <p class="panel-note">根据当前日期时间生成一份娱乐版命理签文。</p>
+          <div class="bazi-box">
+            <strong id="baziValue">甲子年 乙丑月 丙寅日 丁卯时</strong>
+          </div>
+          <div class="bazi-meta">
+            <div class="bazi-chip">
+              <span>五行倾向</span>
+              <strong id="baziElement">金土偏旺</strong>
+            </div>
+            <div class="bazi-chip">
+              <span>今日气运</span>
+              <strong id="baziFortune">上上签</strong>
+            </div>
+          </div>
+          <div class="panel bazi-panel">
+            <p class="section-tag">签解</p>
+            <p id="baziReading" class="panel-note">今日宜稳住心神，先修心，再做事。</p>
+          </div>
+          <div class="panel bazi-panel">
+            <p class="section-tag">宜做</p>
+            <p id="baziAdvice" class="panel-note">适合签到、拜佛、清理杂念。</p>
+          </div>
+          <button id="generateBaziBtn" class="ghost-button">生成八字</button>
+        </section>
+
+        <section id="logSheet" class="detail-sheet" hidden>
+          <blockquote id="oracleText" class="record-quote">心静则明，先敲一下木鱼再说。</blockquote>
+          <div id="eventLog" class="event-log"></div>
+        </section>
+      </section>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
